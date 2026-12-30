@@ -18,6 +18,11 @@ dist/
 backend/.env
 frontend/.env
 
+.agents/
+.claude/
+.cursor/
+.devin/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
